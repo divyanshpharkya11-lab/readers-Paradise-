@@ -103,7 +103,7 @@ class SoundFX {
 }
 
 export class ShelfCatchGame {
-  constructor(rootEl, { catalog = [], assetPrefix = './assets/images/', onInspectBook = null } = {}) {
+  constructor(rootEl, { catalog = [], assetPrefix = './', onInspectBook = null } = {}) {
     this.rootEl = rootEl;
     this.catalog = catalog;
     this.assetPrefix = assetPrefix;

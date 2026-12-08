@@ -25,7 +25,7 @@ function renderStoreShelfDirectory() {
     const firstBook = BOOKS_CATALOG.find((book) => book.shelfGroup === shelf.code);
     const href = firstBook
       ? `./book.html?id=${encodeURIComponent(firstBook.id)}`
-      : '../index.html#book-recommendations';
+      : './index.html#book-recommendations';
     const cleanTitle = shelf.title.replace(/^Shelf [A-Z]\s*·\s*|^Front Table\s*·\s*/, '');
     const codeEnd = String(count).padStart(2, '0');
 

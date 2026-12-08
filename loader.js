@@ -5,7 +5,7 @@ import { nextLoaderVariationIndex } from './book-finder.js';
 
 const STORAGE_KEY = 'rp_loader_variation_idx';
 
-export function getLoaderVariations(assetPrefix = './assets/images/') {
+export function getLoaderVariations(assetPrefix = './') {
   return [
     {
       id: 'sitting',
@@ -63,7 +63,7 @@ function consumeNextVariationIndex(total = 3) {
 }
 
 export class BoyLoaderController {
-  constructor(overlayEl, { assetPrefix = './assets/images/' } = {}) {
+  constructor(overlayEl, { assetPrefix = './' } = {}) {
     this.overlayEl = overlayEl;
     this.variations = getLoaderVariations(assetPrefix);
     this.timer = null;

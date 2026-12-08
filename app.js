@@ -295,7 +295,7 @@ function triggerSurprisePick() {
   const recText = document.getElementById('rec-boy-text');
   if (pick && recStage && recImg) {
     recStage.className = 'boy-vignette__stage boy-pose--hanging boy-stage-enter';
-    recImg.src = './assets/images/boy-hanging.jpg';
+    recImg.src = './boy-hanging.jpg';
     recImg.alt = 'Small boy hanging upside down while picking a surprise book';
     if (recKicker) recKicker.textContent = `SURPRISE · SHELF ${pick.shelfCode}`;
     if (recText) recText.textContent = `Turned the shelves upside down and pulled “${pick.title}”!`;
@@ -308,7 +308,7 @@ function initHeroBookGame() {
 
   heroGame = new ShelfCatchGame(frameEl, {
     catalog: BOOKS_CATALOG,
-    assetPrefix: './assets/images/',
+    assetPrefix: './',
     onInspectBook: (bookId) => openBookModal(bookId),
   });
 
@@ -494,7 +494,7 @@ function renderRecommendations() {
         <div class="empty-state__mascot boy-pose--hanging">
           <img
             class="boy-anim-img"
-            src="./assets/images/boy-hanging.jpg"
+            src="./boy-hanging.jpg"
             alt="Small boy hanging upside down from a rope searching for books"
             width="138"
             height="138"
@@ -573,7 +573,7 @@ function renderShelfDrawer() {
         <div class="empty-state__mascot empty-state__mascot--compact boy-pose--sitting">
           <img
             class="boy-anim-img"
-            src="./assets/images/boy-sitting.jpg"
+            src="./boy-sitting.jpg"
             alt="Small boy sitting and reading while waiting for your saved books"
             width="112"
             height="112"
@@ -666,7 +666,7 @@ function openBookModal(bookId) {
   lastFocusedEl = document.activeElement;
   const saved = isSaved(book.id);
   const mrpText = book.mrp ? ` (MRP ${formatINR(book.mrp)})` : '';
-  const detailPageHref = `./pages/book.html?id=${encodeURIComponent(book.id)}`;
+  const detailPageHref = `./book.html?id=${encodeURIComponent(book.id)}`;
 
   const relatedHtml = related.length
     ? `
@@ -1043,7 +1043,7 @@ function initInteractions() {
 
 function init() {
   const loaderEl = document.getElementById('boy-loader');
-  loader = new BoyLoaderController(loaderEl, { assetPrefix: './assets/images/' });
+  loader = new BoyLoaderController(loaderEl, { assetPrefix: './' });
 
   renderGenreDock();
   renderMoodBar();

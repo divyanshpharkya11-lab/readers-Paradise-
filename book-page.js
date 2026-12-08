@@ -28,7 +28,7 @@ function renderBookPage() {
 
   mount.innerHTML = `
     <nav class="breadcrumb" aria-label="Breadcrumb">
-      <a href="../index.html">All Books</a>
+      <a href="./index.html">All Books</a>
       <span aria-hidden="true">/</span>
       <span>${escapeHtml(book.genre)}</span>
       <span aria-hidden="true">/</span>
@@ -73,7 +73,7 @@ function renderBookPage() {
           <a class="btn-crimson" href="${escapeHtml(book.storeUrl)}" target="_blank" rel="noopener noreferrer">
             Order on readersparadise.co →
           </a>
-          <a class="btn-outline" href="../index.html#book-recommendations">
+          <a class="btn-outline" href="./index.html#book-recommendations">
             ← Back to Recommendations
           </a>
         </div>
@@ -115,7 +115,7 @@ function renderBookPage() {
 
 document.addEventListener('DOMContentLoaded', () => {
   const loader = new BoyLoaderController(document.getElementById('boy-loader'), {
-    assetPrefix: '../assets/images/',
+    assetPrefix: './',
   });
   renderBookPage();
   if (loader.shouldSkipInitial()) {
